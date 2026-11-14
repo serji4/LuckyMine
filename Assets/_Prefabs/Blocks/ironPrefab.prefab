@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 5187291470465604319}
   - component: {fileID: 9177909342255534917}
   - component: {fileID: 3282315765815739712}
+  - component: {fileID: -4190745979626886661}
   m_Layer: 3
   m_Name: ironPrefab
   m_TagString: Block
@@ -109,3 +110,17 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 1, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &-4190745979626886661
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2481188162485366931}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d68b6188370b5ec41b9083a0cb44a03b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  maxHealth: 6
+  points: 40
